@@ -1,6 +1,6 @@
 ## FT-2025-1 meetings
 * [2024-10-15](https://github.com/wmo-im/tt-tdcf/wiki/2024.10.15.tt.tdcf) 13-15 UTC
-* 2024-10-16 13-15 UTC
+* [2024-10-16](https://github.com/wmo-im/tt-tdcf/wiki/2024.10.16.tt.tdcf) 13-15 UTC
 * 2024-11-12 13-15 UTC
 * 2024-11-13 13-15 UTC
 * 2024-12-03 13-15 UTC
